@@ -1,0 +1,7 @@
+body { font-family: -apple-system, system-ui, sans-serif; margin: 0; background: #fafafa; color: #222; }
+header { padding: 24px 32px; border-bottom: 1px solid #eee; background: #fff; }
+h1 { margin: 0; font-size: 22px; }
+#products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; padding: 32px; }
+.card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 16px; }
+.card h2 { font-size: 16px; margin: 0 0 8px; }
+.price { color: #555; }
